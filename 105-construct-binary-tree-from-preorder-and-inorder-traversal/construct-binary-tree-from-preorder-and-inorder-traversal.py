@@ -6,12 +6,15 @@
 #         self.right = right
 class Solution:
     def buildTree(self, preorder: list[int], inorder: list[int]) -> TreeNode | None:
-        if preorder == [] : 
-            return None 
-        root = TreeNode(preorder[0])
-        r_idx = inorder.index(preorder[0])
-        root.left = self.buildTree(preorder[1:len(inorder[:r_idx]) + 1], inorder[:r_idx])
-        root.right = self.buildTree(preorder[len(inorder[:r_idx]) + 1:], inorder[r_idx + 1:])
-        return root
-
+        hashmap = {num:i for i,num in enumerate(inorder)}
+        def build(i,j,a,b):
+        
+            if preorder[i:j+1] == [] :
+                return None 
+            root = TreeNode(preorder[i])
+            r_idx = hashmap[preorder[i]]
+            root.left =build(i+1,i + len(inorder[a:r_idx]),a,r_idx-1)
+            root.right = build(len(inorder[a:r_idx]) + i+1,j, r_idx + 1, b)
+            return root
+        return build(0,len(preorder)-1,0,len(inorder)-1)
         
