@@ -5,20 +5,14 @@ class Trie:
         
 
     def insert(self, word: str) -> None:
-        count = 1
-        def actual_insert(word, d):
-            if not word and count:
-                d["*"] = " "
-                return
-            
-            if word[0] not in d:
-                next_d = {}
-                d[word[0]] = next_d
-                actual_insert(word[1:], next_d)
+        curr = self.root
+        for i in word:
+            if i in curr:
+                curr = curr[i]
             else:
-                next_d = d[word[0]]
-                actual_insert(word[1:], next_d)
-        actual_insert(word,self.root)
+                curr[i] = {}
+                curr = curr[i]
+        curr["*"] = " "
 
 
     def search(self, word: str) -> bool:
