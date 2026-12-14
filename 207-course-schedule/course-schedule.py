@@ -1,17 +1,17 @@
 from collections import deque
 class Solution:
     def canFinish(self, numCourses: int, prerequisites: list[list[int]]) -> bool:
-        nodes = [Node(i) for i in range(numCourses)]
+        nodes = [[] for i in range(numCourses)]
         for pre in prerequisites:
             a,b = pre
-            nodes[a].neighbours.append(nodes[b])
+            nodes[a].append(b)
         super_seen = set()
         def dfs(node, path):
             if node in super_seen:
                 return True
 
             path.add(node)
-            for n in node.neighbours:
+            for n in nodes[node]:
                 if n in super_seen:
                     continue
                 if n in path:
@@ -25,7 +25,7 @@ class Solution:
             
                     
         
-        for node in nodes:
+        for node in range(numCourses):
             
             if not dfs(node,set()):
                 return False
@@ -33,8 +33,3 @@ class Solution:
         
 
 
-class Node:
-    def __init__(self, val = 0, neighbours = None):
-        self.val = val
-        self.neighbours = neighbours if neighbours else []
-        
