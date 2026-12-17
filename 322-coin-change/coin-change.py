@@ -5,6 +5,7 @@ class Solution:
                 return amount//coins[0]
             else:
                 return -1
+        coins.sort()
         dp = [float('inf') for i in range(amount+1)]
         dp[0] = 0
         for coin in coins:
