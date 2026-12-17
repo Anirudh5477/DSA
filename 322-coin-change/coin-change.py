@@ -9,7 +9,9 @@ class Solution:
         dp = [float('inf') for i in range(amount+1)]
         dp[0] = 0
         for coin in coins:
-            for a in range(amount+1):
+            if coin > amount:
+                break
+            for a in range(coin, amount+1):
                 if coin <= a:
-                    dp[a] = min(dp[a] , dp[a-coin]+1)
+                    dp[a] = dp[a] if dp[a] < dp[a-coin]+1 else dp[a-coin] + 1
         return dp[amount] if dp[amount] < 1e9 else -1
