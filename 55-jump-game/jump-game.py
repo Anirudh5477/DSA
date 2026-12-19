@@ -1,18 +1,19 @@
 class Solution:
     def canJump(self, nums: list[int]) -> bool:
-        seen = set()
-        q = deque()
-        q.append(0)
-        seen.add(0)
-
-        while q:
-            idx = q.popleft()
-            jump = nums[idx]
-            if idx+jump >= len(nums) - 1:
+        max_reached = 0
+        reachable = [False for _ in range(len(nums))]
+        reachable[0] = True
+        for idx in range(len(nums)):
+            if not reachable[idx]:
+                return False
+            if idx + nums[idx] >= len(nums) - 1:
                 return True
-            for i in range(idx, idx+jump+1):
-                if i in seen:
-                    continue
-                q.append(i)
-                seen.add(i)
+            if idx+nums[idx] > max_reached:
+                
+                for i in range(max_reached + 1, idx + nums[idx] + 1):
+                    reachable[i] = True
+                max_reached = idx+nums[idx]
+            
         return False
+
+            
