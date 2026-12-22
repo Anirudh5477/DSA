@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 24 | 15 |
+| 28 | 15 |
 
 ---
 
@@ -14,16 +14,16 @@
 
 - [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (1)
-- [bitmasks](#bitmasks) (1)
-- [brute force](#brute-force) (3)
+- [bitmasks](#bitmasks) (2)
+- [brute force](#brute-force) (4)
 - [combinatorics](#combinatorics) (1)
 - [constructive algorithms](#constructive-algorithms) (2)
 - [data structures](#data-structures) (1)
-- [dp](#dp) (1)
-- [greedy](#greedy) (8)
-- [implementation](#implementation) (9)
-- [math](#math) (10)
-- [number theory](#number-theory) (2)
+- [dp](#dp) (3)
+- [greedy](#greedy) (10)
+- [implementation](#implementation) (10)
+- [math](#math) (11)
+- [number theory](#number-theory) (3)
 - [sortings](#sortings) (6)
 - [strings](#strings) (3)
 - [two pointers](#two-pointers) (2)
@@ -46,6 +46,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
 | 2162C | [Beautiful XOR](https://codeforces.com/contest/2162/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2162/C%20-%20Beautiful%20XOR/solution.cpp) |
 
 ### brute force
@@ -53,6 +54,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 4A | [Watermelon](https://codeforces.com/contest/4/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/4/A%20-%20Watermelon/solution.cpp) |
+| 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.cpp) |
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.cpp) |
 
@@ -79,6 +81,8 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 489C | [Given Length and Sum of Digits...](https://codeforces.com/contest/489/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/489/C%20-%20Given%20Length%20and%20Sum%20of%20Digits.../solution.cpp) |
+| 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
 
 ### greedy
@@ -86,6 +90,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 432A | [Choosing Teams](https://codeforces.com/contest/432/problem/A) | 800 | [PyPy 3-64](https://github.com/Anirudh5477/DSA/blob/HEAD/432/A%20-%20Choosing%20Teams/solution.txt) |
+| 489C | [Given Length and Sum of Digits...](https://codeforces.com/contest/489/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/489/C%20-%20Given%20Length%20and%20Sum%20of%20Digits.../solution.cpp) |
 | 2162C | [Beautiful XOR](https://codeforces.com/contest/2162/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2162/C%20-%20Beautiful%20XOR/solution.cpp) |
 | 2248A | [You Delete, I Delete](https://codeforces.com/contest/2248/problem/A) | 800 | [PyPy 3-64](https://github.com/Anirudh5477/DSA/blob/HEAD/2248/A%20-%20You%20Delete%2C%20I%20Delete/solution.txt) |
 | 2248B | [Merge to Match](https://codeforces.com/contest/2248/problem/B) | 1000 | [PyPy 3-64](https://github.com/Anirudh5477/DSA/blob/HEAD/2248/B%20-%20Merge%20to%20Match/solution.txt) |
@@ -93,6 +98,7 @@
 | 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [Python 3](https://github.com/Anirudh5477/DSA/blob/HEAD/2259/C%20-%20101/solution.py) |
 | 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
+| 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.cpp) |
 
 ### implementation
 
@@ -102,6 +108,7 @@
 | 118A | [String Task](https://codeforces.com/contest/118/problem/A) | 1000 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/118/A%20-%20String%20Task/solution.cpp) |
 | 144A | [Arrival of the General](https://codeforces.com/contest/144/problem/A) | 800 | [PyPy 3-64](https://github.com/Anirudh5477/DSA/blob/HEAD/144/A%20-%20Arrival%20of%20the%20General/solution.txt) |
 | 432A | [Choosing Teams](https://codeforces.com/contest/432/problem/A) | 800 | [PyPy 3-64](https://github.com/Anirudh5477/DSA/blob/HEAD/432/A%20-%20Choosing%20Teams/solution.txt) |
+| 489C | [Given Length and Sum of Digits...](https://codeforces.com/contest/489/problem/C) | 1400 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/489/C%20-%20Given%20Length%20and%20Sum%20of%20Digits.../solution.cpp) |
 | 492B | [Vanya and Lanterns](https://codeforces.com/contest/492/problem/B) | 1200 | [PyPy 3-64](https://github.com/Anirudh5477/DSA/blob/HEAD/492/B%20-%20Vanya%20and%20Lanterns/solution.txt) |
 | 2260A | [Monocarp's Contest](https://codeforces.com/contest/2260/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2260/A%20-%20Monocarp's%20Contest/solution.cpp) |
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.cpp) |
@@ -122,6 +129,7 @@
 | 2264C | [Madamant's Skating Dynasty](https://codeforces.com/contest/2264/problem/C) | 1400 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2264/C%20-%20Madamant's%20Skating%20Dynasty/solution.cpp) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
+| 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
 
 ### number theory
 
@@ -129,6 +137,7 @@
 |---|---------|------------|----------|
 | 2259B | [Minus Two](https://codeforces.com/contest/2259/problem/B) | 800 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2259/B%20-%20Minus%20Two/solution.cpp) |
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.cpp) |
+| 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
 
 ### sortings
 
