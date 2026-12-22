@@ -1,0 +1,13 @@
+n = int(input())
+nums = list(map(int,input().split()))
+ 
+min_idx = max_idx = 0
+for i in range(n):
+    if nums[i]<=nums[min_idx]:
+        min_idx = i
+    elif nums[i] > nums[max_idx]:
+        max_idx = i
+if max_idx > min_idx:
+     print(max_idx + (n - min_idx - 1) - 1)
+else:
+    print(max_idx + (n - min_idx - 1))
