@@ -1,0 +1,23 @@
+k =int(input())
+for _ in range(k):
+    n,m = map(int,input().split())
+ 
+    list_n = sorted(list(map(int,input().split())))
+    list_m = sorted(list(map(int,input().split())))
+ 
+    left = 0
+    right = 0
+    ans = 1
+    if n<2*m:
+        print("NO")
+        continue
+ 
+    for i in range(len(list_m)):
+        if not (list_n[i] < list_m[i] and list_n[n - m + i] > list_m[i]):
+            ans = 0
+            break
+    if ans:
+        print("YES")
+    else:
+        print("NO")
+ 
