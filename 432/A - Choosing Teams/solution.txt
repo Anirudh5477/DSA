@@ -1,0 +1,5 @@
+n, k = map(int, input().split())
+scores = map(int, input().split())
+ 
+eligible = sum(1 for x in scores if x + k <= 5)
+print(eligible // 3)
