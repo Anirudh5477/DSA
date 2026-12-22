@@ -6,15 +6,16 @@
 
 | Total Problems | Topics |
 |---|---|
-| 8 | 9 |
+| 9 | 10 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (2)
-- [constructive algorithms](#constructive-algorithms) (1)
-- [greedy](#greedy) (3)
+- [constructive algorithms](#constructive-algorithms) (2)
+- [greedy](#greedy) (4)
 - [implementation](#implementation) (1)
 - [math](#math) (2)
 - [number theory](#number-theory) (1)
@@ -23,6 +24,12 @@
 - [two pointers](#two-pointers) (1)
 
 ---
+
+### bitmasks
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2162C | [Beautiful XOR](https://codeforces.com/contest/2162/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2162/C%20-%20Beautiful%20XOR/solution.cpp) |
 
 ### brute force
 
@@ -35,12 +42,14 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2162C | [Beautiful XOR](https://codeforces.com/contest/2162/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2162/C%20-%20Beautiful%20XOR/solution.cpp) |
 | 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [Python 3](https://github.com/Anirudh5477/DSA/blob/HEAD/2259/C%20-%20101/solution.py) |
 
 ### greedy
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 2162C | [Beautiful XOR](https://codeforces.com/contest/2162/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2162/C%20-%20Beautiful%20XOR/solution.cpp) |
 | 2248B | [Merge to Match](https://codeforces.com/contest/2248/problem/B) | 1000 | [PyPy 3-64](https://github.com/Anirudh5477/DSA/blob/HEAD/2248/B%20-%20Merge%20to%20Match/solution.txt) |
 | 2259A | [Moo Language School](https://codeforces.com/contest/2259/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2259/A%20-%20Moo%20Language%20School/solution.cpp) |
 | 2259C | [101](https://codeforces.com/contest/2259/problem/C) | 1000 | [Python 3](https://github.com/Anirudh5477/DSA/blob/HEAD/2259/C%20-%20101/solution.py) |
