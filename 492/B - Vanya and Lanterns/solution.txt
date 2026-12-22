@@ -1,0 +1,11 @@
+n,l = map(int,input().split())
+numbers = list(map(int, input().split()))
+ 
+numbers.sort()
+max_diff = numbers[0] 
+if l - numbers[-1]>max_diff:
+    max_diff = l - numbers[-1]
+for i  in range(len(numbers)-1):
+    if (numbers[i+1] - numbers[i])/2 > max_diff:
+        max_diff = (numbers[i+1] - numbers[i])/2
+print(max_diff)
