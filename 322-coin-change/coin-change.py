@@ -5,13 +5,15 @@ class Solution:
                 return amount//coins[0]
             else:
                 return -1
-        coins.sort()
-        dp = [float('inf') for i in range(amount+1)]
+        dp = [float("inf") for i in range(amount+1)]
+
         dp[0] = 0
         for coin in coins:
             if coin > amount:
-                break
-            for a in range(coin, amount+1):
-                if coin <= a:
-                    dp[a] = dp[a] if dp[a] < dp[a-coin]+1 else dp[a-coin] + 1
-        return dp[amount] if dp[amount] < 1e9 else -1
+                continue
+            for i in range(len(dp)):
+                if i + coin > amount: 
+                    break
+                if dp[i] != float("inf"):
+                    dp[i+coin] = min(dp[i] + 1, dp[i+coin])
+        return dp[amount] if dp[amount] != float("inf") else -1
