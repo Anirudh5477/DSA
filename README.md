@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 29 | 15 |
+| 32 | 16 |
 
 ---
 
@@ -14,17 +14,18 @@
 
 - [Uncategorized](#uncategorized) (1)
 - [binary search](#binary-search) (1)
-- [bitmasks](#bitmasks) (2)
+- [bitmasks](#bitmasks) (3)
 - [brute force](#brute-force) (4)
 - [combinatorics](#combinatorics) (2)
 - [constructive algorithms](#constructive-algorithms) (2)
-- [data structures](#data-structures) (2)
+- [data structures](#data-structures) (4)
 - [dp](#dp) (4)
-- [greedy](#greedy) (10)
-- [implementation](#implementation) (10)
+- [greedy](#greedy) (12)
+- [implementation](#implementation) (11)
 - [math](#math) (11)
 - [number theory](#number-theory) (3)
-- [sortings](#sortings) (6)
+- [probabilities](#probabilities) (1)
+- [sortings](#sortings) (8)
 - [strings](#strings) (3)
 - [two pointers](#two-pointers) (3)
 
@@ -48,6 +49,7 @@
 |---|---------|------------|----------|
 | 1097B | [Petr and a Combination Lock](https://codeforces.com/contest/1097/problem/B) | 1200 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/1097/B%20-%20Petr%20and%20a%20Combination%20Lock/solution.cpp) |
 | 2162C | [Beautiful XOR](https://codeforces.com/contest/2162/problem/C) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2162/C%20-%20Beautiful%20XOR/solution.cpp) |
+| 2305D | [Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/D%20-%20Separate%20Lily%20Pads/solution.cpp) |
 
 ### brute force
 
@@ -78,6 +80,8 @@
 |---|---------|------------|----------|
 | 577B | [Modulo Sum](https://codeforces.com/contest/577/problem/B) | 1900 | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/577/B%20-%20Modulo%20Sum/solution.cpp) |
 | 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
+| 2305D | [Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/D%20-%20Separate%20Lily%20Pads/solution.cpp) |
+| 2305E | [No Trace](https://codeforces.com/contest/2305/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/E%20-%20No%20Trace/solution.cpp) |
 
 ### dp
 
@@ -102,6 +106,8 @@
 | 2264B | [Knife's Pill Farm](https://codeforces.com/contest/2264/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2264/B%20-%20Knife's%20Pill%20Farm/solution.cpp) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
 | 2297A | [Insert a Number](https://codeforces.com/contest/2297/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2297/A%20-%20Insert%20a%20Number/solution.cpp) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
+| 2305D | [Separate Lily Pads](https://codeforces.com/contest/2305/problem/D) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/D%20-%20Separate%20Lily%20Pads/solution.cpp) |
 
 ### implementation
 
@@ -117,6 +123,7 @@
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.cpp) |
 | 2295A | [Keys and Lockers](https://codeforces.com/contest/2295/problem/A) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2295/A%20-%20Keys%20and%20Lockers/solution.cpp) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
 
 ### math
 
@@ -142,6 +149,12 @@
 | 2260B | [Monocarp and Projects](https://codeforces.com/contest/2260/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2260/B%20-%20Monocarp%20and%20Projects/solution.cpp) |
 | 2297B | [Cut by GCD](https://codeforces.com/contest/2297/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2297/B%20-%20Cut%20by%20GCD/solution.cpp) |
 
+### probabilities
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 2305E | [No Trace](https://codeforces.com/contest/2305/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/E%20-%20No%20Trace/solution.cpp) |
+
 ### sortings
 
 | # | Problem | Difficulty | Solution |
@@ -152,6 +165,8 @@
 | 2264A | [Rumb Needs a Hand](https://codeforces.com/contest/2264/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2264/A%20-%20Rumb%20Needs%20a%20Hand/solution.cpp) |
 | 2264C | [Madamant's Skating Dynasty](https://codeforces.com/contest/2264/problem/C) | 1400 | [C++20 (GCC 13-64)](https://github.com/Anirudh5477/DSA/blob/HEAD/2264/C%20-%20Madamant's%20Skating%20Dynasty/solution.cpp) |
 | 2295B | [Banana Boxes](https://codeforces.com/contest/2295/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2295/B%20-%20Banana%20Boxes/solution.cpp) |
+| 2305B | [Stable Wall](https://codeforces.com/contest/2305/problem/B) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/B%20-%20Stable%20Wall/solution.cpp) |
+| 2305E | [No Trace](https://codeforces.com/contest/2305/problem/E) | Unrated | [C++23 (GCC 14-64, msys2)](https://github.com/Anirudh5477/DSA/blob/HEAD/2305/E%20-%20No%20Trace/solution.cpp) |
 
 ### strings
 
