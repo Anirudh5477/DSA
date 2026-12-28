@@ -3,6 +3,9 @@ public:
     int longestConsecutive(vector<int>& nums) {
         if(nums.size() == 0){return 0;}
         unordered_map<int, int> mp;
+        mp.reserve(nums.size());      // Pre-allocates buckets so the map never rehashes mid-loop
+        mp.max_load_factor(0.25);     // Reduces hash collisions
+
         int ans = 1;
         for (int i : nums){
             if (mp.find(i) != mp.end()) continue;
