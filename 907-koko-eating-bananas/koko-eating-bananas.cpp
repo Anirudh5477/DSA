@@ -2,7 +2,6 @@ class Solution {
 public:
     int minEatingSpeed(vector<int>& piles, int h) {
         if (piles.size() == 1){return (piles[0]-1) / h +1;}
-        sort(piles.begin(), piles.end(), std::greater<int>());
         int left = 0;
         int right = *max_element(piles.begin(), piles.end());
         int k;
