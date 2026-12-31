@@ -2,13 +2,13 @@ class Solution {
 public:
     int minEatingSpeed(vector<int>& piles, int h) {
         if (piles.size() == 1){return (piles[0]-1) / h +1;}
-        int left = 0;
+        int left = 1;
         int right = *max_element(piles.begin(), piles.end());
         int k;
         int ans = 2e9;
         while ( left <= right){
             k = left + (right-left)/2;
-            int t = time_to_finish(piles, k);
+            long long t = time_to_finish(piles, k);
             if (t<=h){ans = k; right = k-1;}
             if (t>h){left = k+1;}
             
@@ -17,9 +17,9 @@ public:
         else{return -1;}
         
     }
-    int time_to_finish(vector<int>&piles , int k){
+    long long time_to_finish(vector<int>&piles , int k){
         if (k==0){return 2e9;}
-        int t = 0;
+        long long t = 0;
         int finished = 0;
         for (int b : piles){
             t+= (b/k);
